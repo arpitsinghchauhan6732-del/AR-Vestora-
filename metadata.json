@@ -1,0 +1,6 @@
+{
+  "name": "VESTORA – Complete E-commerce Platform",
+  "description": "Everything You Need to Learn. Books, Stationery and School Supplies throughout India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
